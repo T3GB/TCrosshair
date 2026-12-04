@@ -20,9 +20,6 @@ Design a desktop crosshair, explore presets and keep your preferred designs toge
 
 download `TCrosshair-Setup.exe` from the [Releases page](https://github.com/T3GB/TCrosshair/releases).
 
-## Getting started
-
-Run the installer, open TCrosshair, select a preset or customize a design, and configure shortcuts. Check the rules of any game before using an overlay.
 
 ## Feedback
 
