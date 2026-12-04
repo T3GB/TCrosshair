@@ -18,7 +18,7 @@ Design a desktop crosshair, explore presets and keep your preferred designs toge
 
 ## Download
 
-Release upload pending. Once published, download `TCrosshair-Setup.exe` from the [Releases page](https://github.com/T3GB/TCrosshair/releases).
+download `TCrosshair-Setup.exe` from the [Releases page](https://github.com/T3GB/TCrosshair/releases).
 
 ## Getting started
 
@@ -29,4 +29,3 @@ Run the installer, open TCrosshair, select a preset or customize a design, and c
 Include the app version, Windows version and steps to reproduce the issue.
 
 ---
-**By T3GB** · Discord: **@tb3e**
