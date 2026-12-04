@@ -4,7 +4,7 @@
 
 Design a desktop crosshair, explore presets and keep your preferred designs together.
 
-![Windows](https://img.shields.io/badge/Platform-Windows-38bdf8?style=flat-square) ![Prepared version](https://img.shields.io/badge/Prepared_version-1.4.0-9b81fc?style=flat-square)
+![Windows](https://img.shields.io/badge/Platform-Windows-38bdf8?style=flat-square) ![Prepared version](https://img.shields.io/badge/Prepared_version-2.0.5-9b81fc?style=flat-square)
 
 [Releases](https://github.com/T3GB/TCrosshair/releases) · [Report a problem](https://github.com/T3GB/TCrosshair/issues/new/choose)
 
