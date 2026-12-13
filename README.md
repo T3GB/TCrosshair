@@ -16,10 +16,6 @@ Open the latest release and download the Windows setup file under **Assets**. Ru
 - **Use** opens the preset in the editor. Adjust the color, thickness, gap, outline and opacity.
 - **Profiles** let you keep multiple designs. Lock a shape to preserve its settings.
 
-## What's new in 2.0.7
-
-The new helmet logo appears in the installer, app, system tray and Settings. Windows displays the app name as **TCrosshair**.
-
 ## Feedback
 
 Include your app version, Windows version and steps to reproduce the issue. For alignment issues, include your display resolution and scaling percentage.
