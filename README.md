@@ -1,28 +1,25 @@
-![TCrosshair — Find your center.](assets/banner.svg)
+<p align="center">
+  <img src="assets/TCrosshair.webp" width="152" alt="TCrosshair">
+</p>
+<h1 align="center">TCrosshair</h1>
+<p align="center">Design a crosshair for Windows, try presets and save your favorites.</p>
+<p align="center">
+  <a href="https://github.com/T3GB/TCrosshair/releases/latest"><strong>Download for Windows</strong></a> ·
+  <a href="https://github.com/T3GB/TCrosshair/issues/new/choose">Report a problem</a>
+</p>
 
-# TCrosshair
+## Get started
 
-Design a desktop crosshair, explore presets and keep your preferred designs together.
+Open the latest release and download the Windows setup file under **Assets**. Run the installer, then open **Browse** to choose a design.
 
-![Windows](https://img.shields.io/badge/Platform-Windows-38bdf8?style=flat-square) ![Prepared version](https://img.shields.io/badge/Prepared_version-2.0.5-9b81fc?style=flat-square)
+- **Try** previews a preset for 10 seconds. Click the countdown to restore your original design early.
+- **Use** opens the preset in the editor. Adjust the color, thickness, gap, outline and opacity.
+- **Profiles** let you keep multiple designs. Lock a shape to preserve its settings.
 
-[Releases](https://github.com/T3GB/TCrosshair/releases) · [Report a problem](https://github.com/T3GB/TCrosshair/issues/new/choose)
+## What's new in 2.0.7
 
-## What you can do
-
-- Cross, Dot, Ring, T and Chevron designer
-- Adjust color, geometry, outline, opacity and motion
-- Browse presets and save a personal collection
-- Import and export designs or PNG artwork
-- Display or active-window centering and visibility shortcut
-
-## Download
-
-download `TCrosshair-Setup.exe` from the [Releases page](https://github.com/T3GB/TCrosshair/releases).
-
+The new helmet logo appears in the installer, app, system tray and Settings. Windows displays the app name as **TCrosshair**.
 
 ## Feedback
 
-Include the app version, Windows version and steps to reproduce the issue.
-
----
+Include your app version, Windows version and steps to reproduce the issue. For alignment issues, include your display resolution and scaling percentage.
