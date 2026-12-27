@@ -4,7 +4,7 @@
 <h1 align="center">TCrosshair</h1>
 <p align="center">Design a crosshair for Windows, try presets and save your favorites.</p>
 <p align="center">
-  <a href="https://github.com/T3GB/TCrosshair/releases/download/v2.0.10/TCrosshair-Setup.exe"><strong>Download TCrosshair 2.0.10 for Windows</strong></a> ·
+  <a href="https://github.com/T3GB/TCrosshair/releases/download/v2.0.13/TCrosshair-Setup.exe"><strong>Download TCrosshair 2.0.13 for Windows</strong></a> ·
   <a href="https://github.com/T3GB/TCrosshair/issues/new/choose">Report a problem</a>
 </p>
 
@@ -25,7 +25,7 @@ Include your app version, Windows version and steps to reproduce the issue. For 
 Open **Settings** and select **Check for updates**. You can also browse the [release history](https://github.com/T3GB/TCrosshair/releases).
 
 <details>
-<summary>Verify TCrosshair 2.0.10 with SHA-256</summary>
+<summary>Verify TCrosshair 2.0.13 with SHA-256</summary>
 
 Run this command in PowerShell from your download folder and compare the result with the hash below.
 
@@ -33,6 +33,6 @@ Run this command in PowerShell from your download folder and compare the result 
 (Get-FileHash .\TCrosshair-Setup.exe -Algorithm SHA256).Hash
 ```
 
-`9058688dc426082171a1463efe7751ecf2a688d4148cde0293a0c083cd1d0adf`
+`e2da307a68fa69730f8aa870b2b722aa599788c8ce00c21b138c8e751beff9fb`
 
 </details>
